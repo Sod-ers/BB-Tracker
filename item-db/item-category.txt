@@ -22,20 +22,20 @@ Head
 Aura
 Head
 Aura
-Misc Slot
-3
+Misc
+Head
 Aura
 Back
 Back
 Aura
 Face
 Back
-Misc Slot
+Misc
 Legs
 Back
-3
 Head
-Misc Slot
+Head
+Misc
 Legs
 Chest
 Arms
@@ -66,170 +66,170 @@ Face
 Face
 Head
 Aura
-Misc Slot
+Misc
 Head
 Head
 Head
 Face
-Legs
-Head
-Head
-Head
-Head
-Back
-Head
-Head
-Head
-Head
-Head
-Aura
-Aura
-Head
-Misc Slot
-Head
-Aura
-Head
-Head
-Face
-Back
-Misc Slot
-Back
-Head
-Aura
-Aura
-Head
-Head
-Face
-Useable / Crafting 
-Flash Sound
-Flash Sound
-Flash Sound
-Flash Sound
-Flash Sound
-Flash Sound
-Flash Sound
-Flash Sound
-Misc Slot
-Back
-Chest
-Head
-Head
-Chest
-Misc Slot
-Head
-Back
-Back
-Chest
-Back
-Misc Slot
-Face
-Head
-Head
-Head
-Legs
-Head
-Chest
-Chest
-Misc Slot
-Face
-Face
-Face
-Face
-Face
-Face
-Back
-Chest
-Aura
-Head
-Head
-Head
-Head
-Head
-Head
-Head
-Head
-Head
-Head
-Head
-Misc Slot
-Head
-Head
-Head
-Face
-Head
-Head
-Head
-Head
-Face
-Face
-Face
-Back
-Back
-Misc Slot
-Misc Slot
-Misc Slot
-Misc Slot
-Misc Slot
-Head
-Chest
-Back
-Face
-Face
-Head
-Head
-Misc Slot
-Back
-Head
-Back
-Face
-Head
-Head
-Back
-Arms
-Head
-Head
-Head
-Face
-Misc Slot
-Head
-Back
-Misc Slot
-Misc Slot
-Face
-Chest
-Arms
-Head
-Head
-Face
-Head
-Back
-Head
-Chest
-Chest
-Arms
-Aura
-Aura
-Aura
-Chest
-Head
-Misc Slot
-Back
-Face
-Back
-Misc Slot
-Head
-Face
-Back
-Back
-Back
-Back
-Misc Slot
-Back
 Legs
 Head
 Head
 Head
 Head
+Back
+Head
+Head
+Head
+Head
+Head
+Aura
+Aura
+Head
+Misc
+Head
+Aura
+Head
+Head
+Face
+Back
+Misc
+Back
+Head
+Aura
+Aura
+Head
+Head
+Face
+Consumable
+Flash Sound
+Flash Sound
+Flash Sound
+Flash Sound
+Flash Sound
+Flash Sound
+Flash Sound
+Flash Sound
+Misc
+Back
+Chest
+Head
+Head
+Chest
+Misc
+Head
+Back
+Back
+Chest
+Back
+Misc
+Face
+Head
+Head
+Head
+Legs
+Head
+Chest
+Chest
+Misc
+Face
+Face
+Face
+Face
+Face
+Face
+Back
+Chest
+Aura
+Head
+Head
+Head
+Head
+Head
+Head
+Head
+Head
+Head
+Head
+Head
+Misc
+Head
+Head
+Head
+Face
+Head
+Head
+Head
+Head
+Face
+Face
+Face
+Back
+Back
+Misc
+Misc
+Misc
+Misc
+Misc
+Head
+Chest
+Back
+Face
+Face
+Head
+Head
+Misc
+Back
+Head
+Back
+Face
+Head
+Head
+Back
+Arms
+Head
+Head
+Head
+Face
+Misc
+Head
+Back
+Misc
+Misc
+Face
+Chest
+Arms
+Head
+Head
+Face
+Head
+Back
+Head
+Chest
+Chest
+Arms
+Aura
+Aura
+Aura
+Chest
+Head
+Misc
+Back
+Face
+Back
+Misc
+Head
+Face
+Back
+Back
+Back
+Back
+Misc
+Back
+Legs
+Head
+Head
+Head
+Head
 Chest
 Head
 Face
@@ -237,7 +237,7 @@ Back
 Back
 Back
 Head
-Misc Slot
+Misc
 Head
 Head
 Head
@@ -251,7 +251,7 @@ Head
 Head
 Head
 Chest
-Misc Slot
+Misc
 Flash Sound
 Flash Sound
 Flash Sound
@@ -275,9 +275,9 @@ Chest
 Arms
 Back
 Flash Sound
-Misc Slot
+Misc
 Arms
-Misc Slot
+Misc
 Face
 Head
 Head
@@ -293,7 +293,7 @@ Head
 Face
 Head
 Aura
-Misc Slot
+Misc
 Head
 Back
 Back
@@ -310,7 +310,7 @@ Chest
 Face
 Face
 Aura
-Misc Slot
+Misc
 Aura
 Face
 Head
@@ -329,8 +329,8 @@ Head
 Back
 Aura
 Head
-Misc Slot
-Misc Slot
+Misc
+Misc
 Face
 Face
 Head
@@ -339,7 +339,7 @@ Head
 Head
 Chest
 Flash Sound
-Misc Slot
+Misc
 Flash Sound
 Head
 Head
@@ -356,9 +356,9 @@ Face
 Head
 Head
 Back
-Misc Slot
+Misc
 Back
-Misc Slot
+Misc
 Back
 Legs
 Head
@@ -368,7 +368,7 @@ Back
 Legs
 Head
 Head
-Misc Slot
+Misc
 Legs
 Head
 Head
@@ -377,8 +377,8 @@ Head
 Head
 Head
 Head
-Misc Slot
-Misc Slot
+Misc
+Misc
 Back
 Face
 Face
@@ -391,7 +391,7 @@ Arms
 Legs
 Head
 Head
-Misc Slot
+Misc
 Aura
 Aura
 Aura
@@ -400,120 +400,120 @@ Aura
 Aura
 Aura
 Aura
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Misc Slot
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Consumable
+Misc
 Aura
-Misc Slot
+Misc
 Head
 Legs
-Misc Slot
-Misc Slot
+Misc
+Misc
 Head
-Misc Slot
+Misc
 Head
 Chest
 Head
@@ -548,19 +548,19 @@ Head
 Head
 Arms
 Back
-Misc Slot
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
-Useable / Crafting 
+Misc
+Consumable
+Consumable
+Consumable
+Consumable
 Chest
 Face
 Chest
 Platinum Care Package
 Platinum Care Package
-Misc Slot
+Misc
 Head
-Misc Slot
+Misc
 Head
 Head
-Misc Slot
+Misc
